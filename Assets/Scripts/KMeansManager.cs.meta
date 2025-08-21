@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1e218c4c1110dcd4595c4b167e98bcf1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dataPointPrefab: {fileID: 1187184156138215274, guid: f51f391fa482d9a43ba7c7af11ec7639, type: 3}
+  - clusterCenterPrefab: {fileID: 3886381724165758572, guid: 375b709868d081942a008c5ec9363b42, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
